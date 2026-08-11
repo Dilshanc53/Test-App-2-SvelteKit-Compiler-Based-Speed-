@@ -1,5 +1,6 @@
 <script lang="ts">
   import '../app.css';
+  let { children } = $props();
 </script>
 
 <div class="min-h-screen bg-slate-900 text-slate-100 font-sans">
@@ -11,6 +12,6 @@
   </nav>
 
   <main class="p-8 max-w-4xl mx-auto">
-    <slot />
+    {@render children()}
   </main>
 </div>
